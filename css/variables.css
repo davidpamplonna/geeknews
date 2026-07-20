@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Oswald:wght@300;400;500;600;700&display=swap");
+
+:root {
+  /*  colors */
+  --primary-color: #295ff2;
+  --text-title: #1e1e1e;
+  --text-description: #505050;
+  --background: #f7f7f7;
+
+  /* fonts */
+  --font-heading: "Inter", sans-serif;
+  --font-title: "Oswald", sans-serif;
+
+  /* border  */
+  --border-radius: 8px;
+}
